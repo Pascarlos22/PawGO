@@ -1,0 +1,443 @@
+.dashboard {
+  min-height: calc(100vh - 80px);
+
+  padding: 3rem 2rem;
+
+  background: var(--color-background);
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.dashboard-header {
+  background: var(--color-surface);
+
+  border-bottom: 1px solid var(--color-border);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-header-container {
+  max-width: 1200px;
+
+  height: 80px;
+
+  margin: 0 auto;
+
+  padding: 0 2rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header .logo {
+  font-size: 1.5rem;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  color: var(--color-text);
+}
+
+.dashboard-nav {
+  display: flex;
+
+  align-items: center;
+
+  gap: 1.5rem;
+}
+
+.dashboard-nav a {
+  color: var(--color-text);
+
+  text-decoration: none;
+
+  font-weight: 500;
+
+  transition: 0.3s ease;
+}
+
+.dashboard-nav a:hover,
+.dashboard-nav a.active {
+  color: var(--color-primary);
+}
+
+.dashboard-nav button {
+  border: none;
+
+  background: transparent;
+
+  color: var(--color-text);
+
+  font: inherit;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.dashboard-nav button:hover {
+  color: var(--color-primary);
+}
+
+/* ===========================
+   CONTENEDOR PRINCIPAL
+=========================== */
+
+.dashboard > section {
+  max-width: 1200px;
+
+  margin: 0 auto 3rem;
+}
+
+/* ===========================
+   BIENVENIDA
+=========================== */
+
+.dashboard-welcome {
+  padding: 2.5rem;
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.welcome-label {
+  margin-bottom: 0.5rem;
+
+  font-size: 0.9rem;
+
+  font-weight: 600;
+
+  color: var(--color-primary);
+
+  text-transform: uppercase;
+}
+
+.dashboard-welcome h1 {
+  margin-bottom: 0.5rem;
+
+  font-size: 2rem;
+}
+
+.dashboard-welcome p:last-child {
+  color: #666;
+}
+
+/* ===========================
+   BUSCADOR
+=========================== */
+
+.dashboard-search {
+  padding: 2rem;
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-search h2 {
+  margin-bottom: 1.5rem;
+}
+
+#search-form {
+  display: flex;
+
+  gap: 1rem;
+}
+
+.search-input {
+  flex: 1;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+}
+
+.search-input span {
+  position: absolute;
+
+  left: 1rem;
+
+  font-size: 1.1rem;
+}
+
+.search-input input {
+  width: 100%;
+
+  padding: 1rem 1rem 1rem 2.8rem;
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-md);
+
+  outline: none;
+
+  font-size: 0.95rem;
+
+  transition: 0.3s ease;
+}
+
+.search-input input:focus {
+  border-color: var(--color-primary);
+
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.08);
+}
+
+/* ===========================
+   TITULOS DE SECCION
+=========================== */
+
+.section-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-end;
+
+  margin-bottom: 1.5rem;
+}
+
+.section-label {
+  margin-bottom: 0.4rem;
+
+  font-size: 0.85rem;
+
+  font-weight: 600;
+
+  color: var(--color-primary);
+
+  text-transform: uppercase;
+}
+
+.section-header h2 {
+  font-size: 1.5rem;
+}
+
+.section-header > a {
+  color: var(--color-primary);
+
+  font-weight: 600;
+
+  text-decoration: none;
+}
+
+.section-header > a:hover {
+  text-decoration: underline;
+}
+
+/* ===========================
+   PASEADORES
+=========================== */
+
+.walker-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 1.5rem;
+}
+
+.walker-card {
+  overflow: hidden;
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  transition: 0.3s ease;
+}
+
+.walker-card:hover {
+  transform: translateY(-4px);
+
+  box-shadow: var(--shadow-md);
+}
+
+.walker-image {
+  min-height: 160px;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  background: #f3f3f3;
+
+  font-size: 4rem;
+}
+
+.walker-info {
+  padding: 1.5rem;
+}
+
+.walker-info h3 {
+  margin-bottom: 0.4rem;
+}
+
+.walker-info p {
+  margin-bottom: 0.8rem;
+
+  color: #666;
+}
+
+.walker-info span {
+  font-size: 0.9rem;
+
+  font-weight: 600;
+}
+
+/* ===========================
+   RESERVAS
+=========================== */
+
+.empty-bookings {
+  padding: 3rem 2rem;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.empty-bookings > span {
+  margin-bottom: 1rem;
+
+  font-size: 2.5rem;
+}
+
+.empty-bookings h3 {
+  margin-bottom: 0.5rem;
+}
+
+.empty-bookings p {
+  margin-bottom: 1.5rem;
+
+  color: #666;
+}
+
+.bookings-list {
+  display: grid;
+
+  gap: 1rem;
+}
+
+.booking-card {
+  display: flex;
+
+  align-items: center;
+
+  gap: 1rem;
+
+  padding: 1.25rem;
+
+  background: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-md);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.booking-icon {
+  width: 48px;
+  height: 48px;
+
+  display: grid;
+  place-items: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: #e8f8ee;
+}
+
+.booking-card h3 {
+  margin: 0.15rem 0 0.35rem;
+}
+
+.booking-card p {
+  color: var(--color-text-secondary);
+}
+
+.booking-status {
+  color: #15803d !important;
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+}
+
+.booking-notes {
+  margin-top: 0.45rem;
+
+  font-size: 0.9rem;
+
+  font-style: italic;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 2rem 1rem;
+  }
+
+  .dashboard-header-container {
+    padding: 0 1rem;
+  }
+
+  .dashboard-nav {
+    gap: 0.8rem;
+  }
+
+  .dashboard-nav a {
+    display: none;
+  }
+
+  #search-form {
+    flex-direction: column;
+  }
+
+  .walker-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-welcome {
+    padding: 2rem;
+  }
+}

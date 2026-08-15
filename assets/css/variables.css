@@ -1,0 +1,33 @@
+:root {
+  /* ===== COLORES ===== */
+
+  --color-primary: #22c55e;
+  --color-primary-hover: #16a34a;
+
+  --color-background: #f5f7fa;
+  --color-surface: #ffffff;
+
+  --color-text: #1f2937;
+  --color-text-secondary: #6b7280;
+
+  --color-border: #e5e7eb;
+
+  /* ===== SOMBRAS ===== */
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.08);
+
+  /* ===== BORDES ===== */
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* ===== ESPACIADOS ===== */
+
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 6rem;
+}

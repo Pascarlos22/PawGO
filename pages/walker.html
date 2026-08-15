@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PawGo | Perfil del paseador</title>
+
+    <link rel="stylesheet" href="../assets/css/reset.css" />
+    <link rel="stylesheet" href="../assets/css/variables.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/responsive.css" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/dashboard.css" />
+    <link rel="stylesheet" href="../assets/css/walker.css" />
+  </head>
+
+  <body>
+    <header class="dashboard-header">
+      <div class="dashboard-header-container">
+        <a href="dashboard.html" class="logo">🐾 PawGo</a>
+        <nav class="dashboard-nav">
+          <a href="dashboard.html">Inicio</a>
+          <a href="profile.html">Mi perfil</a>
+          <button id="logout-btn" type="button">Cerrar sesión</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="walker-page">
+      <a class="back-link" href="dashboard.html">← Volver a los paseadores</a>
+
+      <section id="walker-profile" class="walker-profile">
+        <h1 id="walker-name">Paseador</h1>
+
+        <p id="walker-location"></p>
+
+        <p id="walker-service"></p>
+
+        <p id="walker-rating"></p>
+
+        <p id="walker-price"></p>
+
+        <p id="walker-experience"></p>
+
+        <form id="booking-form" class="booking-form" hidden>
+          <div>
+            <p class="section-label">Reservar servicio</p>
+            <h2>Coordiná tu paseo</h2>
+          </div>
+          <label for="booking-pet">Mascota</label>
+          <select id="booking-pet" required></select>
+          <div class="booking-fields">
+            <div>
+              <label for="booking-date">Fecha</label
+              ><input id="booking-date" type="date" required />
+            </div>
+            <div>
+              <label for="booking-time">Horario</label
+              ><input id="booking-time" type="time" required />
+            </div>
+          </div>
+          <label for="booking-notes">Indicaciones (opcional)</label>
+          <textarea
+            id="booking-notes"
+            rows="3"
+            placeholder="Ej.: necesita un paseo tranquilo"
+          ></textarea>
+          <button class="btn btn-primary" type="submit">
+            Confirmar reserva
+          </button>
+          <p
+            id="booking-message"
+            class="booking-message"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="../assets/js/walker.js"></script>
+  </body>
+</html>

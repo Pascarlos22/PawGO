@@ -1,0 +1,134 @@
+.walker-page {
+  max-width: 760px;
+  min-height: calc(100vh - 80px);
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+.walker-profile,
+.booking-form {
+  padding: 2rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+.walker-profile > p {
+  margin: 0.65rem 0;
+  color: var(--color-text-secondary);
+}
+.walker-profile > h1 {
+  font-size: 2.2rem;
+}
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-top: 2rem;
+  box-shadow: none;
+}
+.booking-form h2 {
+  margin-bottom: 0.35rem;
+}
+.booking-form label {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font: inherit;
+}
+.booking-form textarea {
+  resize: vertical;
+}
+.booking-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.booking-fields > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.booking-form button {
+  border: 0;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+.booking-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+.booking-message {
+  min-height: 1.3rem;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+.booking-message a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+.bookings-list {
+  display: grid;
+  gap: 1rem;
+}
+.booking-card {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.25rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+.booking-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8f8ee;
+  font-size: 1.35rem;
+}
+.booking-card h3 {
+  margin: 0.15rem 0 0.35rem;
+}
+.booking-card p {
+  color: var(--color-text-secondary);
+}
+.booking-status {
+  color: #15803d !important;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.booking-notes {
+  margin-top: 0.45rem;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+@media (max-width: 600px) {
+  .walker-page {
+    padding: 2rem 1rem;
+  }
+  .walker-profile,
+  .booking-form {
+    padding: 1.5rem;
+  }
+  .booking-fields {
+    grid-template-columns: 1fr;
+  }
+}

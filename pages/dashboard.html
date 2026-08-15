@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PawGo | Dashboard</title>
+
+    <link rel="stylesheet" href="../assets/css/reset.css" />
+    <link rel="stylesheet" href="../assets/css/variables.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/responsive.css" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/dashboard.css" />
+  </head>
+
+  <body>
+    <header class="dashboard-header">
+      <div class="dashboard-header-container">
+        <a href="../index.html" class="logo"> PawGo </a>
+
+        <nav class="dashboard-nav">
+          <a href="dashboard.html" class="active"> Inicio </a>
+
+          <a href="profile.html"> Mi perfil </a>
+
+          <button id="logout-btn">Cerrar sesión</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <section class="dashboard-welcome">
+        <div>
+          <p class="welcome-label">Bienvenido de nuevo</p>
+
+          <h1 id="welcome-message">¡Hola!</h1>
+
+          <p>Encontrá el paseador ideal para tu mascota.</p>
+        </div>
+      </section>
+
+      <section class="dashboard-search">
+        <h2>¿Qué necesitás hoy?</h2>
+
+        <form id="search-form">
+          <div class="search-input">
+            <span> 🔎 </span>
+
+            <input
+              type="text"
+              id="search"
+              placeholder="Buscá paseadores o cuidadores..."
+            />
+          </div>
+
+          <button type="submit" class="btn btn-primary">Buscar</button>
+        </form>
+      </section>
+
+      <section class="featured-walkers">
+        <div class="section-header">
+          <div>
+            <p class="section-label">Recomendados</p>
+
+            <h2>Paseadores destacados</h2>
+          </div>
+
+          <a href="#walker-grid"> Ver todos </a>
+        </div>
+
+        <div class="walker-grid" id="walker-grid">
+          <article class="walker-card">
+            <div class="walker-image">🐕</div>
+
+            <div class="walker-info">
+              <h3>Sofía Martínez</h3>
+
+              <p>Mar del Plata</p>
+
+              <span> ⭐ 4.9 </span>
+            </div>
+          </article>
+
+          <article class="walker-card">
+            <div class="walker-image">🐶</div>
+
+            <div class="walker-info">
+              <h3>Lucas Fernández</h3>
+
+              <p>Mar del Plata</p>
+
+              <span> ⭐ 4.8 </span>
+            </div>
+          </article>
+
+          <article class="walker-card">
+            <div class="walker-image">🦮</div>
+
+            <div class="walker-info">
+              <h3>Martina López</h3>
+
+              <p>Mar del Plata</p>
+
+              <span> ⭐ 4.9 </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="upcoming-bookings">
+        <div class="section-header">
+          <div>
+            <p class="section-label">Tus actividades</p>
+
+            <h2>Próximas reservas</h2>
+          </div>
+
+          <a href="#bookings-list"> Ver reservas </a>
+        </div>
+
+        <div id="bookings-list" class="bookings-list"></div>
+      </section>
+    </main>
+
+    <script src="../assets/js/dashboard.js"></script>
+  </body>
+</html>

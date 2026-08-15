@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>PawGo | Mi perfil</title>
+
+    <link rel="stylesheet" href="../assets/css/reset.css" />
+    <link rel="stylesheet" href="../assets/css/variables.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/responsive.css" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/dashboard.css" />
+    <link rel="stylesheet" href="../assets/css/profile.css" />
+  </head>
+
+  <body>
+    <header class="dashboard-header">
+      <div class="dashboard-header-container">
+        <a href="dashboard.html" class="logo"> PawGo </a>
+
+        <nav class="dashboard-nav">
+          <a href="dashboard.html"> Inicio </a>
+
+          <a href="profile.html" class="active"> Mi perfil </a>
+
+          <button id="logout-btn">Cerrar sesión</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="profile">
+      <section class="profile-header">
+        <div class="profile-avatar">🐾</div>
+
+        <div class="profile-title">
+          <p class="section-label">Mi cuenta</p>
+
+          <h1 id="profile-name">Mi perfil</h1>
+
+          <p id="profile-role">Dueño de mascota</p>
+        </div>
+      </section>
+
+      <section class="profile-content">
+        <div class="profile-card">
+          <div class="section-header">
+            <div>
+              <p class="section-label">Información personal</p>
+
+              <h2>Mis datos</h2>
+            </div>
+
+            <button id="edit-profile-btn" class="btn btn-secondary">
+              Editar
+            </button>
+          </div>
+
+          <div class="profile-info">
+            <div class="info-group">
+              <span> Nombre completo </span>
+
+              <strong id="profile-full-name"> - </strong>
+            </div>
+
+            <div class="info-group">
+              <span> Correo electrónico </span>
+
+              <strong id="profile-email"> - </strong>
+            </div>
+
+            <div class="info-group">
+              <span> Tipo de cuenta </span>
+
+              <strong id="profile-account-type"> - </strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="pets-card">
+          <div class="section-header">
+            <div>
+              <p class="section-label">Mis mascotas</p>
+
+              <h2>Mis perros</h2>
+            </div>
+
+            <button id="add-pet-btn" class="btn btn-primary">
+              + Agregar mascota
+            </button>
+          </div>
+
+          <div id="pets-container" class="pets-container">
+            <div class="empty-pets">
+              <span> 🐶 </span>
+
+              <h3>Todavía no agregaste mascotas</h3>
+
+              <p>Agregá tu primera mascota para empezar a usar PawGo.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="../assets/js/profile.js"></script>
+  </body>
+</html>

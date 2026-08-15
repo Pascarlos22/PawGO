@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PawGo | Panel de paseador</title>
+    <link rel="stylesheet" href="../assets/css/reset.css" />
+    <link rel="stylesheet" href="../assets/css/variables.css" />
+    <link rel="stylesheet" href="../assets/css/layout.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/responsive.css" />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/dashboard.css" />
+    <link rel="stylesheet" href="../assets/css/walker-dashboard.css" />
+  </head>
+  <body>
+    <header class="dashboard-header">
+      <div class="dashboard-header-container">
+        <a href="../index.html" class="logo">🐾 PawGo</a>
+        <nav class="dashboard-nav">
+          <a href="walker-dashboard.html" class="active">Mi panel</a>
+          <a href="profile.html">Mi cuenta</a>
+          <button id="logout-btn" type="button">Cerrar sesión</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="walker-dashboard">
+      <section class="walker-welcome">
+        <p class="section-label">Panel de paseador</p>
+        <h1 id="walker-welcome">¡Hola!</h1>
+        <p>Completá tu perfil para que los dueños puedan conocerte.</p>
+      </section>
+
+      <section class="walker-summary" aria-label="Resumen de actividad">
+        <article>
+          <span>📅</span><strong id="walks-count">0</strong>
+          <p>Próximos paseos</p>
+        </article>
+        <article>
+          <span>⭐</span><strong>Nuevo</strong>
+          <p>Tu valoración</p>
+        </article>
+        <article>
+          <span>🐾</span><strong id="availability-status">Sin definir</strong>
+          <p>Disponibilidad</p>
+        </article>
+      </section>
+
+      <section class="professional-card">
+        <div class="section-header">
+          <div>
+            <p class="section-label">Perfil profesional</p>
+            <h2>Tu servicio</h2>
+          </div>
+        </div>
+
+        <form id="professional-form" class="professional-form">
+          <div class="form-group">
+            <label for="walker-bio">Presentación</label
+            ><textarea
+              id="walker-bio"
+              rows="4"
+              placeholder="Contales a los dueños sobre tu experiencia y tu forma de trabajar."
+            ></textarea>
+          </div>
+          <div class="professional-fields">
+            <div class="form-group">
+              <label for="walker-location">Zona</label
+              ><input
+                id="walker-location"
+                type="text"
+                placeholder="Ej.: Mar del Plata"
+              />
+            </div>
+            <div class="form-group">
+              <label for="walker-experience">Experiencia (años)</label
+              ><input
+                id="walker-experience"
+                type="number"
+                min="0"
+                placeholder="Ej.: 3"
+              />
+            </div>
+            <div class="form-group">
+              <label for="walker-service">Servicio</label
+              ><select id="walker-service">
+                <option value="Paseos">Paseos</option>
+                <option value="Cuidado">Cuidado</option>
+                <option value="Paseos y cuidado">Paseos y cuidado</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="walker-price">Tarifa por servicio</label
+              ><input
+                id="walker-price"
+                type="number"
+                min="0"
+                placeholder="Ej.: 6500"
+              />
+            </div>
+          </div>
+
+          <fieldset class="availability-fieldset">
+            <legend>Disponibilidad</legend>
+            <label
+              ><input type="checkbox" name="availability" value="Lunes" />
+              Lun</label
+            ><label
+              ><input type="checkbox" name="availability" value="Martes" />
+              Mar</label
+            ><label
+              ><input type="checkbox" name="availability" value="Miércoles" />
+              Mié</label
+            ><label
+              ><input type="checkbox" name="availability" value="Jueves" />
+              Jue</label
+            ><label
+              ><input type="checkbox" name="availability" value="Viernes" />
+              Vie</label
+            ><label
+              ><input type="checkbox" name="availability" value="Sábado" />
+              Sáb</label
+            ><label
+              ><input type="checkbox" name="availability" value="Domingo" />
+              Dom</label
+            >
+          </fieldset>
+          <button class="btn btn-primary" type="submit">
+            Guardar perfil profesional
+          </button>
+          <p
+            id="professional-message"
+            class="professional-message"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+
+      <section class="walker-requests">
+        <p class="section-label">Actividad</p>
+        <h2>Solicitudes recibidas</h2>
+        <div class="empty-bookings">
+          <span>🐾</span>
+          <h3>Todavía no tenés solicitudes</h3>
+          <p>Cuando un dueño reserve tu servicio, aparecerá acá.</p>
+        </div>
+      </section>
+    </main>
+    <script src="../assets/js/walker-dashboard.js"></script>
+  </body>
+</html>
